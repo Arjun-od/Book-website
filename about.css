@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins';
+}
+
+h1{
+    font-family: 'poppins';
+    margin-left: 3px;
+    color: green;
+    font-size: 24px;
+}
+
+footer{
+    height: 80px;
+    background-color: #1a1a1a;
+    color: #ffff;
+    display: flex;
+    padding: ;
+    box-sizing: border-box;
+    margin: 0;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+footer .texts{
+    /* border: 2px solid white; */
+    height: 60%;
+    margin-left: 20px;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 30px;
+}
+
+.texts:first-child{
+    display: block;
+    gap: 0px;
+    overflow: hidden;
+}
+
+footer .texts p{
+    font-size: 12px;
+    text-align: center;
+}
+
+footer .texts a{
+    font-size: 12px;
+    color: #ffff;
+}
+
+footer a:hover{
+    color: #cccc;
+}
