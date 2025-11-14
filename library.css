@@ -297,20 +297,20 @@ body.dark-mode #button-backward:hover{
     margin-top: 2%;
     margin-bottom: 2%;
     width: 100%;
-    border: 2px solid rgb(0, 255, 13);
+    /* border: 2px solid rgb(0, 255, 13); */
 }
 
 .book-card{
     height: 280px;
-    border: 2px solid rgb(98, 0, 255);
+    /* border: 2px solid rgb(98, 0, 255); */
     width: 100%;
     box-sizing: border-box;
     padding-left: 0px;
     font-size: 13px;
     overflow: hidden;
     color: #1a1a1a;
-    box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.1);
     background-color: #fafafa;
+    box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.3);
 }
 
 body.dark-mode .book-card{
@@ -336,7 +336,7 @@ body.dark-mode .book-card{
 }
 
 .book-card .list{
-    border: 3px solid rgba(233, 22, 128, 0.3);
+    /* border: 3px solid rgba(233, 22, 128, 0.3); */
     box-sizing: border-box;
     padding: 0;
 }
@@ -436,7 +436,7 @@ body.dark-mode footer{
 }
 
 footer .texts{
-    border: 2px solid white;
+    /* border: 2px solid white; */
     height: 60%;
     margin-left: 1em;
     width: 50%;
@@ -473,7 +473,48 @@ body.dark-mode footer a:hover{
 }
 
 @media screen and (max-width:1023px) {
+     footer .texts{
+    /* border: 2px solid white; */
+    height: 80%;
+    margin-left: 1em;
+    width: 55%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 0.9rem;
+}
+
+.texts:first-child{
+    gap: 0px;
+    box-sizing: border-box;
+    display: flex;
+    /* border: 2px solid white; */
+    padding: 0% 4px;
+}
+.texts:first-child h6{
+    margin: 2px;
+    text-align: center;
+    font-weight: 100;
+    font-size: 0.9rem;
+    /* font-weight: 700; */
+}
+footer .texts:nth-child(2){
+   text-align: center;
+   font-size: 0.9rem;
+}
+
+footer .texts:nth-child(3){
+    display: flex;
     
+}
+
+footer .texts a{
+    font-size: 0.8rem;
+    color: #ffff;
+    margin: 0.4em;
+    
+
+}
 }
 
 @media screen and (max-width:767px) {
@@ -506,8 +547,51 @@ body.dark-mode footer a:hover{
     .novel-card{
         flex: 0 0 60%;
     }
+
+    footer .texts{
+    /* border: 2px solid white; */
+    height: 80%;
+    margin-left: 1em;
+    width: 55%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 0.9rem;
 }
 
+.texts:first-child{
+    gap: 0px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    /* border: 2px solid white; */
+    padding: 0% 4px;
+}
+.texts:first-child h6{
+    margin: 2px;
+    text-align: center;
+    font-weight: 100;
+    font-size: 0.6rem;
+    font-weight: 700;
+}
+footer .texts:nth-child(2){
+   text-align: center;
+}
+
+footer .texts:nth-child(3){
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+}
+
+footer .texts a{
+    font-size: 0.6rem;
+    color: #ffff;
+    margin: 0.4em;
+    
+
+}
+}
 @media screen and (max-width:375px) {
 
     .slide-card{
@@ -522,4 +606,49 @@ body.dark-mode footer a:hover{
     .novel-card{
         flex: 0 0 100%;
     }
+}
+
+@media screen and (max-width:380px) {
+
+    footer .texts{
+    /* border: 2px solid white; */
+    height: 80%;
+    margin-left: 1em;
+    width: 55%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 0.6rem;
+}
+
+.texts:first-child{
+    gap: 0px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+.texts:first-child h6{
+    margin: 2px;
+    text-align: center;
+    font-weight: 100;
+    font-size: 0.6rem;
+}
+footer .texts:nth-child(2){
+   text-align: center;
+}
+
+footer .texts:nth-child(3){
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+}
+
+footer .texts a{
+    font-size: 0.6rem;
+    color: #ffff;
+    margin: 0.4em;
+    
+}
+
+
 }
